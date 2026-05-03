@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Bash(uv run *)",
+      "Bash(pm2 *)",
+      "Bash(git *)",
+      "Bash(mkdir *)",
+      "Bash(ls *)",
+      "Bash(cat *)",
+      "Bash(claude *)",
+      "Bash(chmod *)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash scripts/hooks/stop_hook.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "mcpServers": {
+    "email": {
+      "command": "uv",
+      "args": ["run", "python", "mcp_servers/email_server.py"]
+    },
+    "social": {
+      "command": "uv",
+      "args": ["run", "python", "mcp_servers/social_server.py"]
+    }
+  }
+}

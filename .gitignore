@@ -1,0 +1,54 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# UV
+.python-version
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PM2
+.pm2/
+logs/
+
+# Playwright
+playwright/.cache/
+
+# Secrets & sessions
+*.session
+*.token
+credentials.json
+token.json
+client_secret*.json
+
+# Docker
+docker-compose.override.yml
+
+# Temporary
+*.tmp
+*.bak
